@@ -41,8 +41,8 @@ def claen_metadata(filepath):
 
 def main():
     print(BANNER)
-    buseferburapathdegilaq = input("Fotoğraf yolunu buraya yaz: ").strip().strip("'\"")
-    claen_metadata(buseferburapathdegilaq)
+    yetkiliabilerkızmasindiyepath = input("Fotoğraf yolunu buraya yaz: ").strip().strip("'\"")
+    claen_metadata(yetkiliabilerkızmasindiyepath)
 
 if __name__ == "__main__":
     main()
